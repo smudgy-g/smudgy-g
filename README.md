@@ -1,37 +1,35 @@
-## Adam Griffiths 
-### G'day! 🖖
+## G'day, I'm Adam 🖖
 
-I am a **full stack software engineer** utilizing key JavaScript technologies born and raised in Australia 🇦🇺 and living in Berlin 🇩🇪
+**Lead full stack engineer.** Australian 🇦🇺, living in France 🇫🇷.
 
+Most recently I was the sole engineer at [checkandrent.com](https://checkandrent.com), Germany's largest platform for renting, leasing and buying trucks and trailers. I ran the whole stack: architecture, product delivery, infrastructure, security and GDPR.
 
-I enjoy the journey of software development and the continuous learning of new technologies. I have a deep love for coding and creating solutions for businesses and individuals. I am eager to take on new opportunities that allow me to contribute to this ever-changing world of technology.
+- 📈 Built the lead pipeline behind an **8× rise in monthly leads**
+- 💶 Built a billing system from scratch that invoiced **€112k**
+- 🤖 Built an **AI software factory** that took a GitHub issue to a reviewed, tested draft PR (agents planned, coded and reviewed in sandboxed worktrees, then CI, AI review, my sign-off and Playwright UAT)
+- 🚀 Shipped ~330 PRs and 110+ database migrations in 2026
+
+I like working closely with founders, turning business goals into a technical plan, and owning features from the first conversation to production.
 
 🐩 Dog person.
 
-### 🚀 Current technologies I'm using
+### 🛠️ What I work with
 
-**FRONT END**
-* React.js
-* Next.js
-* Redux 
-* Typescript
-* Tailwind CSS
-* HTML / CSS
+- **Languages:** TypeScript · JavaScript · SQL · Python
+- **Frontend:** Vue 3 · Nuxt 4 · React · Next.js · SvelteKit · Tailwind CSS · Storybook
+- **Backend & data:** Node.js · PostgreSQL · Supabase · PostGIS · Deno · Koa · Flask
+- **Testing & delivery:** Vitest · Playwright · Lighthouse · Sentry · GitHub Actions · Vercel · Docker
+- **AI engineering:** agentic coding workflows · multi-agent review pipelines · Mastra
 
-**BACK END**
-* Node.js
-* Express
-* Koa
-* MongoDB
-* PostgreSQL
-* ORMs - Prisma & Mongoose
+### 🔭 Side projects
 
-### 🔭 Check out some projects I've contributed to
-[exhibit - social media platform](https://exhibit-one.vercel.app/)
-[kiosk inventory management](https://warm-biscochitos-618c98.netlify.app)
+- **Lire:** SvelteKit web app and Chrome extension for reading real news and graded stories in French and Spanish. Tap a word to see its translation and CEFR level, and saved words become spaced-repetition flashcards.
+- **Embroidery:** React and Flask app for a local embroidery group that turns uploaded images into stitch files for embroidery machines.
 
-[lendify](https://grand-tapioca-07d51d.netlify.app/)
+More on my site: **[projects](https://www.adamgriff.dev/projects)**
 
-[Medusa](https://64f1a2f3c1b6bb42dab99971--golden-basbousa-7bd2a4.netlify.app/)
+### 🤙 Get in touch
 
-🤙 Get in touch with me if you would like to hire or collaborate with me.
+Open to new roles and collaborations.
+
+[Website](https://www.adamgriff.dev) · [CV](https://www.adamgriff.dev/cv) · [Projects](https://www.adamgriff.dev/projects)
