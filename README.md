@@ -7,7 +7,6 @@ Most recently I was the sole engineer at [checkandrent.com](https://checkandrent
 - 📈 Built the lead pipeline behind an **8× rise in monthly leads**
 - 💶 Built a billing system from scratch that invoiced **€112k**
 - 🤖 Built an **AI software factory** that took a GitHub issue to a reviewed, tested draft PR (agents planned, coded and reviewed in sandboxed worktrees, then CI, AI review, my sign-off and Playwright UAT)
-- 🚀 Shipped ~330 PRs and 110+ database migrations in 2026
 
 I like working closely with founders, turning business goals into a technical plan, and owning features from the first conversation to production.
 
